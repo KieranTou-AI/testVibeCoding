@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DBHub 数据库技术社区</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="DBHub 首页">
+        <span class="brand-mark">D</span>
+        <span>DBHub</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#discussions">问答</a>
+        <a href="#topics">数据库专题</a>
+        <a href="#events">活动</a>
+        <a href="#members">专家</a>
+      </nav>
+      <div class="header-actions">
+        <a class="ghost-button" href="#newsletter">订阅</a>
+        <a class="solid-button" href="#join">加入社区</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="join">
+        <div class="hero-copy">
+          <p class="eyebrow">面向 DBA、数据库内核与数据平台工程师</p>
+          <h1>DBHub</h1>
+          <p class="hero-text">
+            聚合 SQL 优化、数据库内核、分布式事务、备份恢复和生产故障复盘，让数据库问题有可验证的答案。
+          </p>
+          <form class="search-panel" role="search">
+            <label class="sr-only" for="search">搜索问题、文章或专家</label>
+            <input id="search" type="search" placeholder="搜索：慢 SQL、索引失效、主从延迟、TiDB 调优..." />
+            <button type="submit">搜索</button>
+          </form>
+          <div class="hero-stats" aria-label="社区数据">
+            <span><strong>26K</strong>数据库从业者</span>
+            <span><strong>8.7K</strong>诊断案例</span>
+            <span><strong>180</strong>实战专题</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="数据库技术社区协作场景">
+          <img src="assets/community-hero.png" alt="数据库工程师围绕监控面板、查询计划和架构图协作排障" />
+          <div class="live-card">
+            <span class="pulse"></span>
+            <div>
+              <strong>实时诊断</strong>
+              <p>76 个数据库问题正在排查</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-grid" id="discussions">
+        <div class="section-heading">
+          <p class="eyebrow">今日热点</p>
+          <h2>正在被数据库工程师认真讨论</h2>
+        </div>
+        <div class="feed">
+          <article class="discussion featured">
+            <div class="discussion-meta">
+              <span>性能优化</span>
+              <span>36 分钟前</span>
+            </div>
+            <h3>同一条 SQL 在线上突然变慢，如何判断是统计信息、索引还是锁等待？</h3>
+            <p>来自电商、金融和 SaaS 团队的排查路径，重点讨论执行计划、等待事件和回归验证。</p>
+            <div class="discussion-footer">
+              <span>86 回复</span>
+              <span>1.8K 浏览</span>
+            </div>
+          </article>
+          <article class="discussion">
+            <div class="discussion-meta">
+              <span>高可用</span>
+              <span>1 小时前</span>
+            </div>
+            <h3>主从延迟持续升高时，业务侧和数据库侧分别应该先做什么？</h3>
+            <p>覆盖复制链路、热点事务、批量写入、只读流量切换和降级策略。</p>
+            <div class="discussion-footer">
+              <span>42 回复</span>
+              <span>940 浏览</span>
+            </div>
+          </article>
+          <article class="discussion">
+            <div class="discussion-meta">
+              <span>内核</span>
+              <span>2 小时前</span>
+            </div>
+            <h3>PostgreSQL VACUUM 调得太激进，会给生产库带来哪些副作用？</h3>
+            <p>从膨胀控制、冻结年龄、IO 压力和业务低峰窗口开始制定参数策略。</p>
+            <div class="discussion-footer">
+              <span>31 回复</span>
+              <span>720 浏览</span>
+            </div>
+          </article>
+        </div>
+        <aside class="sidebar">
+          <div class="panel">
+            <h2>本周榜单</h2>
+            <ol class="rank-list">
+              <li><span>PostgreSQL 索引误区</span><strong>9.4K</strong></li>
+              <li><span>MySQL 主从延迟排查清单</span><strong>7.8K</strong></li>
+              <li><span>分布式事务一致性案例</span><strong>6.2K</strong></li>
+            </ol>
+          </div>
+          <div class="panel compact-panel">
+            <h2>社区信号</h2>
+            <p>71% 的热门讨论附带执行计划、监控截图、表结构或可复现 SQL。</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="topics" id="topics">
+        <div class="section-heading">
+          <p class="eyebrow">数据库专题</p>
+          <h2>按诊断和治理流程组织内容</h2>
+        </div>
+        <div class="topic-filters" aria-label="专题筛选">
+          <button class="active" type="button" data-filter="all">全部</button>
+          <button type="button" data-filter="sql">SQL</button>
+          <button type="button" data-filter="engine">内核</button>
+          <button type="button" data-filter="distributed">分布式</button>
+          <button type="button" data-filter="ops">运维</button>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card" data-topic="sql">
+            <span class="topic-icon">SQL</span>
+            <h3>SQL 与索引优化</h3>
+            <p>执行计划、统计信息、索引设计、慢查询定位和回归测试。</p>
+          </article>
+          <article class="topic-card" data-topic="engine">
+            <span class="topic-icon">BUF</span>
+            <h3>数据库内核</h3>
+            <p>存储引擎、事务隔离、锁、MVCC、WAL 和查询优化器。</p>
+          </article>
+          <article class="topic-card" data-topic="distributed">
+            <span class="topic-icon">TX</span>
+            <h3>分布式数据库</h3>
+            <p>分片、Raft、多副本、分布式事务、弹性扩容和跨机房容灾。</p>
+          </article>
+          <article class="topic-card" data-topic="ops">
+            <span class="topic-icon">DBA</span>
+            <h3>DBA 实战运维</h3>
+            <p>备份恢复、权限审计、容量规划、监控告警和故障复盘。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section" id="events">
+        <div>
+          <p class="eyebrow">线上活动</p>
+          <h2>把数据库经验推进到可复用手册</h2>
+          <p>
+            每周组织慢 SQL 会诊、生产故障复盘和内核源码走读。活动结束后沉淀为可检索的诊断步骤和案例库。
+          </p>
+        </div>
+        <div class="event-list">
+          <article>
+            <time datetime="2026-07-11">7 月 11 日</time>
+            <h3>慢 SQL 会诊：从执行计划到索引重构</h3>
+            <span>实战工作坊 · 90 分钟</span>
+          </article>
+          <article>
+            <time datetime="2026-07-18">7 月 18 日</time>
+            <h3>线上复盘：一次主从延迟导致的读一致性事故</h3>
+            <span>案例拆解 · 60 分钟</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="members" id="members">
+        <div class="section-heading">
+          <p class="eyebrow">社区专家</p>
+          <h2>经验来自一线数据库实践者</h2>
+        </div>
+        <div class="member-grid">
+          <article>
+            <span class="avatar">林</span>
+            <h3>林泽</h3>
+            <p>资深 DBA · 关注 MySQL 高可用和备份恢复</p>
+          </article>
+          <article>
+            <span class="avatar">周</span>
+            <h3>周若宁</h3>
+            <p>数据库内核工程师 · 维护 PostgreSQL 专题</p>
+          </article>
+          <article>
+            <span class="avatar">陈</span>
+            <h3>陈启明</h3>
+            <p>数据平台负责人 · 分享分布式数据库治理实践</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <div>
+          <p class="eyebrow">数据库周报</p>
+          <h2>每周五收到精选诊断案例</h2>
+        </div>
+        <form>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="name@example.com" />
+          <button type="submit">订阅</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>DBHub</span>
+      <span>为认真解决数据库问题的工程师建立。</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
